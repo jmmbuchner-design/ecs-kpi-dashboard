@@ -1,0 +1,901 @@
+order_id,days_ago,category,region,revenue
+1001,90,Sportswear,North Rhine-Westphalia,47.90
+1002,90,Supplements,Bavaria,55.59
+1003,90,Accessories,Bavaria,27.68
+1004,90,Equipment,North Rhine-Westphalia,75.21
+1005,90,Supplements,Bavaria,55.65
+1006,90,Supplements,Bavaria,105.66
+1007,90,Equipment,Bavaria,206.72
+1008,90,Sportswear,Bavaria,152.62
+1009,90,Equipment,North Rhine-Westphalia,37.57
+1010,90,Supplements,Hesse,122.87
+1011,90,Equipment,North Rhine-Westphalia,217.68
+1012,90,Supplements,Hesse,48.66
+1013,90,Equipment,Hesse,143.63
+1014,90,Accessories,Hesse,66.26
+1015,90,Sportswear,North Rhine-Westphalia,89.18
+1016,89,Equipment,Bavaria,213.68
+1017,89,Equipment,Hesse,55.76
+1018,89,Equipment,Berlin,176.85
+1019,89,Supplements,North Rhine-Westphalia,96.08
+1020,89,Sportswear,Bavaria,88.22
+1021,89,Accessories,Bavaria,14.23
+1022,89,Equipment,Berlin,177.99
+1023,89,Equipment,North Rhine-Westphalia,347.40
+1024,89,Sportswear,Bavaria,129.54
+1025,88,Equipment,Hesse,66.53
+1026,88,Sportswear,Bavaria,111.55
+1027,88,Supplements,Berlin,16.97
+1028,88,Sportswear,Hesse,84.16
+1029,88,Sportswear,North Rhine-Westphalia,178.01
+1030,88,Equipment,Bavaria,227.40
+1031,88,Supplements,Bavaria,36.62
+1032,88,Equipment,North Rhine-Westphalia,273.51
+1033,88,Supplements,Bavaria,108.12
+1034,88,Accessories,Berlin,39.47
+1035,88,Supplements,Berlin,74.86
+1036,88,Supplements,Berlin,104.51
+1037,87,Supplements,Bavaria,126.89
+1038,87,Supplements,Hesse,43.30
+1039,87,Equipment,North Rhine-Westphalia,328.68
+1040,87,Sportswear,Bavaria,151.21
+1041,87,Equipment,North Rhine-Westphalia,67.83
+1042,87,Accessories,Hesse,6.36
+1043,87,Accessories,Bavaria,53.11
+1044,87,Equipment,North Rhine-Westphalia,64.25
+1045,87,Supplements,Bavaria,17.25
+1046,87,Supplements,North Rhine-Westphalia,57.95
+1047,87,Supplements,North Rhine-Westphalia,50.34
+1048,86,Supplements,North Rhine-Westphalia,21.52
+1049,86,Equipment,North Rhine-Westphalia,59.62
+1050,86,Sportswear,Bavaria,154.31
+1051,86,Supplements,North Rhine-Westphalia,80.20
+1052,86,Supplements,Hesse,98.00
+1053,86,Accessories,Berlin,28.46
+1054,86,Supplements,Berlin,117.98
+1055,86,Supplements,Hesse,131.75
+1056,86,Equipment,North Rhine-Westphalia,348.36
+1057,86,Equipment,Bavaria,292.25
+1058,85,Sportswear,North Rhine-Westphalia,94.39
+1059,85,Equipment,Berlin,283.63
+1060,85,Sportswear,Berlin,38.50
+1061,85,Supplements,North Rhine-Westphalia,119.94
+1062,85,Supplements,Bavaria,102.91
+1063,85,Sportswear,Bavaria,113.08
+1064,85,Supplements,Berlin,115.93
+1065,85,Accessories,Hesse,17.50
+1066,85,Supplements,Berlin,60.46
+1067,85,Supplements,North Rhine-Westphalia,28.69
+1068,85,Supplements,Bavaria,65.77
+1069,85,Equipment,North Rhine-Westphalia,71.78
+1070,84,Supplements,North Rhine-Westphalia,98.77
+1071,84,Supplements,Bavaria,48.29
+1072,84,Accessories,Bavaria,71.19
+1073,84,Equipment,North Rhine-Westphalia,121.82
+1074,84,Supplements,North Rhine-Westphalia,102.88
+1075,84,Supplements,Hesse,68.53
+1076,84,Equipment,Bavaria,276.06
+1077,84,Supplements,Hesse,111.08
+1078,84,Accessories,Berlin,56.96
+1079,84,Equipment,Bavaria,63.32
+1080,83,Accessories,Bavaria,30.40
+1081,83,Equipment,Hesse,306.71
+1082,83,Supplements,Hesse,134.59
+1083,83,Supplements,Bavaria,54.09
+1084,83,Equipment,Hesse,57.94
+1085,83,Supplements,Berlin,55.05
+1086,82,Sportswear,North Rhine-Westphalia,39.12
+1087,82,Supplements,North Rhine-Westphalia,86.18
+1088,82,Sportswear,Hesse,44.00
+1089,82,Supplements,North Rhine-Westphalia,89.28
+1090,82,Sportswear,Berlin,125.31
+1091,82,Accessories,Hesse,54.87
+1092,82,Equipment,North Rhine-Westphalia,56.06
+1093,82,Supplements,North Rhine-Westphalia,65.67
+1094,81,Sportswear,Bavaria,134.13
+1095,81,Sportswear,Berlin,146.51
+1096,81,Supplements,North Rhine-Westphalia,122.81
+1097,81,Equipment,Bavaria,135.11
+1098,81,Sportswear,North Rhine-Westphalia,44.56
+1099,81,Sportswear,Bavaria,27.07
+1100,81,Supplements,North Rhine-Westphalia,130.98
+1101,81,Sportswear,Berlin,47.48
+1102,80,Equipment,Hesse,27.43
+1103,80,Supplements,Bavaria,41.84
+1104,80,Equipment,Bavaria,345.32
+1105,80,Supplements,North Rhine-Westphalia,71.80
+1106,80,Sportswear,Bavaria,110.68
+1107,80,Accessories,Hesse,47.37
+1108,80,Sportswear,North Rhine-Westphalia,153.28
+1109,80,Accessories,Bavaria,72.37
+1110,80,Accessories,North Rhine-Westphalia,64.04
+1111,80,Sportswear,North Rhine-Westphalia,67.47
+1112,80,Supplements,Hesse,42.35
+1113,79,Accessories,Berlin,35.46
+1114,79,Supplements,North Rhine-Westphalia,35.79
+1115,79,Sportswear,Bavaria,147.84
+1116,79,Accessories,North Rhine-Westphalia,68.98
+1117,79,Supplements,Bavaria,59.03
+1118,79,Sportswear,North Rhine-Westphalia,145.08
+1119,79,Sportswear,Hesse,170.23
+1120,79,Equipment,Bavaria,97.36
+1121,78,Accessories,Hesse,68.19
+1122,78,Accessories,North Rhine-Westphalia,78.71
+1123,78,Supplements,Bavaria,19.80
+1124,78,Accessories,Berlin,32.44
+1125,78,Supplements,Bavaria,147.23
+1126,78,Accessories,Bavaria,40.17
+1127,78,Accessories,Bavaria,27.28
+1128,78,Supplements,Hesse,100.82
+1129,78,Sportswear,North Rhine-Westphalia,35.46
+1130,78,Accessories,North Rhine-Westphalia,26.54
+1131,78,Accessories,North Rhine-Westphalia,63.35
+1132,78,Accessories,Bavaria,52.23
+1133,78,Accessories,Hesse,56.40
+1134,78,Supplements,North Rhine-Westphalia,27.62
+1135,78,Sportswear,Bavaria,106.28
+1136,77,Supplements,Bavaria,89.57
+1137,77,Accessories,North Rhine-Westphalia,46.84
+1138,77,Supplements,North Rhine-Westphalia,74.00
+1139,77,Accessories,North Rhine-Westphalia,9.54
+1140,77,Sportswear,Bavaria,106.85
+1141,77,Sportswear,North Rhine-Westphalia,165.79
+1142,77,Accessories,Bavaria,51.43
+1143,77,Accessories,North Rhine-Westphalia,18.67
+1144,77,Sportswear,Berlin,85.24
+1145,77,Supplements,Bavaria,40.77
+1146,77,Supplements,North Rhine-Westphalia,56.79
+1147,77,Supplements,Bavaria,141.70
+1148,77,Sportswear,North Rhine-Westphalia,41.85
+1149,76,Supplements,Bavaria,109.02
+1150,76,Supplements,Hesse,125.44
+1151,76,Equipment,Hesse,95.58
+1152,76,Equipment,North Rhine-Westphalia,169.68
+1153,76,Sportswear,Berlin,146.36
+1154,76,Equipment,Bavaria,21.68
+1155,76,Supplements,Hesse,22.21
+1156,75,Accessories,Bavaria,75.34
+1157,75,Accessories,Bavaria,75.69
+1158,75,Equipment,Berlin,28.05
+1159,75,Sportswear,Hesse,65.06
+1160,75,Supplements,Bavaria,22.53
+1161,75,Equipment,Hesse,329.17
+1162,75,Supplements,North Rhine-Westphalia,74.63
+1163,75,Supplements,North Rhine-Westphalia,77.74
+1164,75,Supplements,North Rhine-Westphalia,39.58
+1165,75,Supplements,North Rhine-Westphalia,44.32
+1166,74,Supplements,North Rhine-Westphalia,20.79
+1167,74,Supplements,North Rhine-Westphalia,105.58
+1168,74,Equipment,Berlin,294.83
+1169,74,Accessories,North Rhine-Westphalia,23.39
+1170,74,Supplements,Bavaria,67.72
+1171,74,Equipment,Hesse,182.70
+1172,74,Supplements,Bavaria,83.19
+1173,74,Equipment,Bavaria,229.67
+1174,73,Equipment,Bavaria,197.77
+1175,73,Supplements,North Rhine-Westphalia,27.76
+1176,73,Supplements,North Rhine-Westphalia,108.64
+1177,73,Supplements,North Rhine-Westphalia,76.08
+1178,73,Sportswear,North Rhine-Westphalia,44.56
+1179,73,Sportswear,Bavaria,107.25
+1180,73,Accessories,Hesse,60.15
+1181,73,Equipment,Hesse,54.51
+1182,73,Supplements,Bavaria,44.38
+1183,73,Supplements,North Rhine-Westphalia,51.56
+1184,72,Accessories,Berlin,70.89
+1185,72,Supplements,Hesse,99.50
+1186,72,Sportswear,North Rhine-Westphalia,32.52
+1187,72,Supplements,Bavaria,80.68
+1188,72,Supplements,Hesse,26.29
+1189,72,Supplements,Bavaria,91.20
+1190,72,Equipment,North Rhine-Westphalia,205.01
+1191,72,Sportswear,Bavaria,151.73
+1192,72,Sportswear,Hesse,163.41
+1193,71,Sportswear,Bavaria,75.90
+1194,71,Sportswear,Bavaria,78.62
+1195,71,Sportswear,Berlin,39.15
+1196,71,Equipment,Berlin,319.33
+1197,71,Supplements,Bavaria,16.30
+1198,71,Supplements,North Rhine-Westphalia,75.44
+1199,71,Equipment,Bavaria,151.51
+1200,71,Accessories,North Rhine-Westphalia,28.88
+1201,71,Supplements,Berlin,107.37
+1202,70,Sportswear,North Rhine-Westphalia,153.53
+1203,70,Equipment,North Rhine-Westphalia,219.17
+1204,70,Supplements,Berlin,136.17
+1205,70,Sportswear,Bavaria,127.02
+1206,70,Supplements,Bavaria,54.74
+1207,70,Sportswear,Bavaria,101.00
+1208,69,Sportswear,Berlin,85.33
+1209,69,Sportswear,Bavaria,121.94
+1210,69,Supplements,Bavaria,95.83
+1211,69,Supplements,Bavaria,141.58
+1212,69,Sportswear,Berlin,152.12
+1213,69,Supplements,North Rhine-Westphalia,47.01
+1214,69,Supplements,Bavaria,135.00
+1215,69,Sportswear,Hesse,172.52
+1216,69,Supplements,Bavaria,104.54
+1217,69,Sportswear,North Rhine-Westphalia,149.59
+1218,69,Equipment,Bavaria,180.64
+1219,69,Sportswear,Bavaria,49.66
+1220,69,Sportswear,Berlin,26.04
+1221,68,Sportswear,Bavaria,177.76
+1222,68,Supplements,Hesse,82.18
+1223,68,Sportswear,North Rhine-Westphalia,28.91
+1224,68,Equipment,North Rhine-Westphalia,172.69
+1225,68,Equipment,Hesse,247.03
+1226,68,Supplements,Bavaria,119.19
+1227,68,Equipment,Hesse,26.28
+1228,68,Equipment,Bavaria,239.55
+1229,68,Sportswear,North Rhine-Westphalia,25.23
+1230,68,Supplements,Hesse,139.34
+1231,68,Supplements,Hesse,122.69
+1232,68,Supplements,Hesse,76.64
+1233,67,Accessories,Bavaria,74.55
+1234,67,Accessories,Berlin,65.46
+1235,67,Supplements,Hesse,134.14
+1236,67,Accessories,Hesse,30.19
+1237,67,Supplements,Bavaria,32.03
+1238,67,Sportswear,Berlin,58.61
+1239,67,Equipment,Berlin,176.08
+1240,67,Equipment,North Rhine-Westphalia,295.13
+1241,66,Accessories,Hesse,45.30
+1242,66,Sportswear,North Rhine-Westphalia,34.81
+1243,66,Sportswear,Hesse,48.32
+1244,66,Accessories,North Rhine-Westphalia,63.29
+1245,66,Supplements,Hesse,60.84
+1246,66,Accessories,Hesse,12.62
+1247,66,Accessories,Hesse,8.59
+1248,66,Supplements,North Rhine-Westphalia,52.92
+1249,65,Equipment,North Rhine-Westphalia,290.70
+1250,65,Equipment,North Rhine-Westphalia,264.11
+1251,65,Sportswear,Bavaria,100.11
+1252,65,Equipment,Bavaria,75.64
+1253,65,Supplements,Bavaria,110.15
+1254,65,Supplements,Bavaria,30.65
+1255,65,Sportswear,Bavaria,107.80
+1256,65,Sportswear,Hesse,46.87
+1257,65,Equipment,North Rhine-Westphalia,278.44
+1258,65,Supplements,North Rhine-Westphalia,27.26
+1259,65,Supplements,North Rhine-Westphalia,111.97
+1260,64,Supplements,North Rhine-Westphalia,108.03
+1261,64,Supplements,North Rhine-Westphalia,25.20
+1262,64,Equipment,Bavaria,305.07
+1263,64,Sportswear,Berlin,133.53
+1264,64,Sportswear,Hesse,46.41
+1265,64,Equipment,Berlin,175.17
+1266,64,Supplements,Berlin,62.78
+1267,64,Supplements,North Rhine-Westphalia,57.76
+1268,64,Supplements,Bavaria,66.61
+1269,64,Accessories,Bavaria,70.60
+1270,63,Equipment,Bavaria,277.52
+1271,63,Supplements,North Rhine-Westphalia,129.80
+1272,63,Equipment,Hesse,233.81
+1273,63,Sportswear,Bavaria,77.11
+1274,63,Equipment,Bavaria,316.71
+1275,63,Accessories,Hesse,27.27
+1276,63,Supplements,Bavaria,53.27
+1277,63,Supplements,Hesse,27.23
+1278,63,Supplements,Bavaria,48.21
+1279,63,Supplements,Bavaria,37.30
+1280,63,Sportswear,Hesse,152.78
+1281,63,Equipment,North Rhine-Westphalia,91.41
+1282,63,Supplements,Bavaria,40.46
+1283,62,Equipment,North Rhine-Westphalia,89.24
+1284,62,Sportswear,Hesse,51.93
+1285,62,Supplements,Berlin,88.65
+1286,62,Supplements,Bavaria,91.35
+1287,62,Accessories,Bavaria,30.72
+1288,62,Supplements,North Rhine-Westphalia,81.60
+1289,61,Sportswear,Bavaria,44.78
+1290,61,Supplements,Bavaria,102.80
+1291,61,Equipment,North Rhine-Westphalia,254.80
+1292,61,Equipment,Hesse,156.07
+1293,61,Supplements,Bavaria,89.04
+1294,61,Sportswear,North Rhine-Westphalia,75.51
+1295,61,Equipment,North Rhine-Westphalia,323.65
+1296,61,Supplements,Hesse,58.41
+1297,61,Supplements,North Rhine-Westphalia,34.64
+1298,61,Supplements,North Rhine-Westphalia,29.81
+1299,61,Equipment,Berlin,123.29
+1300,61,Supplements,Hesse,147.31
+1301,61,Supplements,Hesse,127.40
+1302,61,Supplements,North Rhine-Westphalia,64.84
+1303,60,Accessories,Hesse,72.69
+1304,60,Accessories,Bavaria,62.72
+1305,60,Accessories,Bavaria,62.08
+1306,60,Sportswear,Bavaria,123.84
+1307,60,Sportswear,Hesse,31.60
+1308,60,Sportswear,Bavaria,60.22
+1309,60,Accessories,Bavaria,73.47
+1310,59,Accessories,Bavaria,75.17
+1311,59,Equipment,North Rhine-Westphalia,234.82
+1312,59,Equipment,Hesse,117.20
+1313,59,Supplements,Bavaria,29.94
+1314,59,Sportswear,North Rhine-Westphalia,141.51
+1315,59,Supplements,Hesse,55.66
+1316,59,Supplements,North Rhine-Westphalia,73.28
+1317,59,Equipment,Berlin,279.68
+1318,59,Sportswear,North Rhine-Westphalia,109.12
+1319,59,Equipment,Berlin,52.08
+1320,59,Supplements,Bavaria,125.94
+1321,59,Equipment,North Rhine-Westphalia,215.84
+1322,58,Equipment,Berlin,190.50
+1323,58,Accessories,North Rhine-Westphalia,72.18
+1324,58,Sportswear,Bavaria,53.48
+1325,58,Accessories,North Rhine-Westphalia,7.54
+1326,58,Sportswear,Hesse,91.25
+1327,58,Supplements,Bavaria,89.08
+1328,58,Supplements,Hesse,106.08
+1329,58,Supplements,North Rhine-Westphalia,137.56
+1330,58,Sportswear,Bavaria,115.13
+1331,58,Accessories,North Rhine-Westphalia,25.46
+1332,58,Equipment,Bavaria,82.07
+1333,58,Supplements,Bavaria,90.70
+1334,58,Equipment,Hesse,86.78
+1335,57,Supplements,Hesse,146.71
+1336,57,Supplements,North Rhine-Westphalia,145.05
+1337,57,Equipment,North Rhine-Westphalia,111.61
+1338,57,Sportswear,Hesse,44.89
+1339,57,Accessories,Hesse,5.97
+1340,57,Supplements,Hesse,25.10
+1341,57,Equipment,Hesse,165.67
+1342,57,Equipment,Hesse,105.66
+1343,57,Sportswear,Bavaria,57.46
+1344,57,Sportswear,Hesse,159.95
+1345,57,Accessories,Bavaria,37.81
+1346,56,Supplements,North Rhine-Westphalia,75.98
+1347,56,Accessories,Bavaria,61.22
+1348,56,Supplements,North Rhine-Westphalia,118.26
+1349,56,Accessories,Hesse,57.81
+1350,56,Accessories,Bavaria,11.88
+1351,56,Supplements,Berlin,110.40
+1352,56,Accessories,Bavaria,53.01
+1353,56,Sportswear,Berlin,67.40
+1354,55,Supplements,Berlin,148.16
+1355,55,Sportswear,Bavaria,37.28
+1356,55,Supplements,Berlin,18.57
+1357,55,Accessories,Hesse,10.28
+1358,55,Sportswear,Hesse,57.39
+1359,55,Equipment,Bavaria,310.60
+1360,55,Supplements,Bavaria,147.59
+1361,55,Sportswear,North Rhine-Westphalia,46.10
+1362,55,Supplements,Bavaria,30.06
+1363,55,Supplements,Hesse,147.52
+1364,55,Sportswear,North Rhine-Westphalia,79.32
+1365,55,Sportswear,North Rhine-Westphalia,45.07
+1366,55,Supplements,Hesse,21.99
+1367,54,Accessories,North Rhine-Westphalia,42.76
+1368,54,Sportswear,Hesse,33.29
+1369,54,Equipment,Bavaria,130.09
+1370,54,Accessories,Berlin,52.01
+1371,54,Supplements,Hesse,85.96
+1372,54,Sportswear,Bavaria,159.62
+1373,53,Sportswear,Bavaria,143.69
+1374,53,Supplements,Bavaria,79.71
+1375,53,Supplements,North Rhine-Westphalia,96.28
+1376,53,Supplements,Hesse,19.83
+1377,53,Accessories,Berlin,36.35
+1378,53,Sportswear,Bavaria,136.93
+1379,53,Sportswear,Bavaria,94.90
+1380,53,Supplements,Hesse,43.31
+1381,53,Supplements,Bavaria,72.99
+1382,53,Supplements,North Rhine-Westphalia,50.17
+1383,53,Equipment,Bavaria,142.65
+1384,53,Sportswear,North Rhine-Westphalia,70.05
+1385,52,Equipment,North Rhine-Westphalia,203.40
+1386,52,Equipment,Berlin,312.29
+1387,52,Supplements,North Rhine-Westphalia,39.35
+1388,52,Equipment,Bavaria,42.70
+1389,52,Accessories,Bavaria,55.30
+1390,52,Sportswear,Hesse,126.44
+1391,52,Sportswear,Berlin,126.08
+1392,51,Supplements,Hesse,55.26
+1393,51,Equipment,North Rhine-Westphalia,213.40
+1394,51,Supplements,Bavaria,96.73
+1395,51,Equipment,Hesse,290.00
+1396,51,Sportswear,Bavaria,169.63
+1397,51,Accessories,Bavaria,50.11
+1398,51,Sportswear,Bavaria,103.48
+1399,50,Sportswear,Berlin,34.99
+1400,50,Supplements,Berlin,29.37
+1401,50,Supplements,Hesse,60.83
+1402,50,Equipment,Bavaria,271.01
+1403,50,Accessories,Hesse,16.24
+1404,50,Equipment,Bavaria,294.74
+1405,50,Equipment,North Rhine-Westphalia,150.71
+1406,50,Sportswear,Hesse,130.29
+1407,50,Equipment,North Rhine-Westphalia,183.28
+1408,50,Supplements,North Rhine-Westphalia,118.34
+1409,50,Equipment,Bavaria,32.79
+1410,50,Supplements,North Rhine-Westphalia,77.66
+1411,50,Sportswear,Bavaria,153.10
+1412,50,Supplements,Bavaria,131.87
+1413,50,Sportswear,Berlin,83.83
+1414,50,Equipment,Hesse,334.36
+1415,50,Sportswear,North Rhine-Westphalia,114.21
+1416,50,Sportswear,Hesse,153.03
+1417,49,Sportswear,Berlin,104.40
+1418,49,Supplements,Hesse,71.36
+1419,49,Sportswear,Berlin,174.53
+1420,49,Supplements,North Rhine-Westphalia,107.67
+1421,49,Sportswear,Hesse,107.31
+1422,49,Supplements,North Rhine-Westphalia,67.69
+1423,49,Accessories,Berlin,36.81
+1424,49,Supplements,North Rhine-Westphalia,59.30
+1425,49,Equipment,Bavaria,137.84
+1426,49,Equipment,Bavaria,37.08
+1427,49,Equipment,North Rhine-Westphalia,228.97
+1428,49,Accessories,North Rhine-Westphalia,53.91
+1429,49,Supplements,Bavaria,50.88
+1430,49,Supplements,Berlin,19.80
+1431,49,Supplements,Hesse,147.82
+1432,49,Supplements,Bavaria,142.55
+1433,48,Sportswear,North Rhine-Westphalia,71.02
+1434,48,Equipment,North Rhine-Westphalia,58.39
+1435,48,Supplements,Hesse,147.48
+1436,48,Supplements,North Rhine-Westphalia,92.28
+1437,48,Supplements,North Rhine-Westphalia,101.74
+1438,48,Sportswear,Bavaria,83.56
+1439,48,Sportswear,Berlin,150.63
+1440,47,Accessories,Bavaria,52.84
+1441,47,Supplements,Bavaria,53.13
+1442,47,Equipment,North Rhine-Westphalia,124.61
+1443,47,Equipment,Hesse,85.62
+1444,47,Equipment,Hesse,182.43
+1445,47,Accessories,Hesse,58.81
+1446,47,Equipment,Bavaria,178.04
+1447,46,Supplements,Bavaria,58.66
+1448,46,Supplements,Hesse,102.43
+1449,46,Sportswear,North Rhine-Westphalia,158.74
+1450,46,Supplements,Hesse,144.63
+1451,46,Supplements,Hesse,135.75
+1452,46,Supplements,North Rhine-Westphalia,24.16
+1453,46,Sportswear,Hesse,150.18
+1454,46,Sportswear,Bavaria,60.94
+1455,46,Equipment,Bavaria,274.55
+1456,46,Sportswear,North Rhine-Westphalia,83.13
+1457,46,Accessories,North Rhine-Westphalia,73.74
+1458,45,Supplements,Berlin,43.46
+1459,45,Sportswear,Hesse,53.85
+1460,45,Supplements,Bavaria,53.75
+1461,45,Supplements,Bavaria,112.07
+1462,45,Accessories,North Rhine-Westphalia,31.05
+1463,45,Accessories,Hesse,71.04
+1464,45,Sportswear,Bavaria,145.93
+1465,45,Supplements,North Rhine-Westphalia,129.29
+1466,44,Supplements,Hesse,73.78
+1467,44,Accessories,Bavaria,79.87
+1468,44,Accessories,Bavaria,53.46
+1469,44,Sportswear,Hesse,29.62
+1470,44,Supplements,Berlin,130.25
+1471,44,Accessories,North Rhine-Westphalia,62.38
+1472,44,Supplements,North Rhine-Westphalia,72.61
+1473,43,Accessories,Hesse,51.50
+1474,43,Sportswear,Bavaria,117.34
+1475,43,Equipment,Bavaria,113.12
+1476,43,Equipment,Berlin,143.36
+1477,43,Supplements,North Rhine-Westphalia,147.77
+1478,43,Supplements,North Rhine-Westphalia,95.64
+1479,43,Supplements,North Rhine-Westphalia,103.82
+1480,43,Supplements,Hesse,65.63
+1481,43,Equipment,North Rhine-Westphalia,135.05
+1482,43,Supplements,North Rhine-Westphalia,95.35
+1483,43,Accessories,North Rhine-Westphalia,8.10
+1484,43,Supplements,North Rhine-Westphalia,29.78
+1485,42,Equipment,Bavaria,56.81
+1486,42,Supplements,Berlin,53.11
+1487,42,Accessories,Bavaria,54.28
+1488,42,Equipment,North Rhine-Westphalia,163.39
+1489,42,Sportswear,North Rhine-Westphalia,28.26
+1490,42,Accessories,Hesse,48.12
+1491,42,Supplements,Hesse,93.31
+1492,42,Sportswear,Bavaria,25.11
+1493,42,Equipment,North Rhine-Westphalia,237.40
+1494,41,Supplements,North Rhine-Westphalia,115.61
+1495,41,Equipment,North Rhine-Westphalia,152.03
+1496,41,Accessories,Bavaria,71.06
+1497,41,Supplements,North Rhine-Westphalia,36.37
+1498,41,Equipment,Hesse,243.31
+1499,41,Supplements,Berlin,132.46
+1500,41,Supplements,Hesse,44.07
+1501,41,Accessories,North Rhine-Westphalia,70.73
+1502,40,Sportswear,Berlin,163.32
+1503,40,Supplements,Berlin,68.01
+1504,40,Accessories,Berlin,9.87
+1505,40,Sportswear,Berlin,28.59
+1506,40,Equipment,North Rhine-Westphalia,116.80
+1507,40,Equipment,Berlin,112.83
+1508,40,Supplements,Bavaria,141.87
+1509,40,Sportswear,Hesse,43.17
+1510,40,Equipment,North Rhine-Westphalia,259.13
+1511,40,Equipment,Berlin,67.53
+1512,40,Supplements,North Rhine-Westphalia,76.20
+1513,40,Supplements,North Rhine-Westphalia,130.43
+1514,39,Equipment,Berlin,279.25
+1515,39,Sportswear,Hesse,121.01
+1516,39,Equipment,Bavaria,86.21
+1517,39,Supplements,Hesse,70.14
+1518,39,Supplements,North Rhine-Westphalia,64.44
+1519,39,Supplements,Bavaria,67.85
+1520,39,Supplements,Bavaria,37.35
+1521,39,Supplements,Berlin,40.80
+1522,39,Supplements,Bavaria,134.98
+1523,39,Supplements,North Rhine-Westphalia,86.57
+1524,39,Supplements,North Rhine-Westphalia,144.73
+1525,39,Sportswear,North Rhine-Westphalia,129.73
+1526,39,Sportswear,Hesse,104.82
+1527,38,Sportswear,Berlin,131.36
+1528,38,Supplements,Bavaria,66.98
+1529,38,Supplements,Bavaria,43.54
+1530,38,Supplements,North Rhine-Westphalia,130.86
+1531,38,Sportswear,North Rhine-Westphalia,117.07
+1532,38,Supplements,Bavaria,128.63
+1533,38,Supplements,Bavaria,115.55
+1534,38,Supplements,North Rhine-Westphalia,143.94
+1535,38,Supplements,Bavaria,73.46
+1536,38,Supplements,North Rhine-Westphalia,51.57
+1537,38,Accessories,North Rhine-Westphalia,59.52
+1538,38,Accessories,Bavaria,53.24
+1539,37,Accessories,North Rhine-Westphalia,71.72
+1540,37,Sportswear,North Rhine-Westphalia,53.72
+1541,37,Supplements,North Rhine-Westphalia,76.99
+1542,37,Supplements,Berlin,65.26
+1543,37,Supplements,North Rhine-Westphalia,135.25
+1544,37,Supplements,Bavaria,127.80
+1545,37,Sportswear,Berlin,73.25
+1546,37,Supplements,Bavaria,35.86
+1547,37,Sportswear,North Rhine-Westphalia,54.11
+1548,37,Sportswear,Bavaria,144.41
+1549,36,Sportswear,Hesse,25.29
+1550,36,Supplements,Bavaria,130.01
+1551,36,Supplements,Bavaria,108.85
+1552,36,Supplements,Bavaria,79.15
+1553,36,Sportswear,Hesse,164.38
+1554,36,Sportswear,Bavaria,151.29
+1555,36,Supplements,Hesse,107.97
+1556,35,Supplements,Bavaria,20.30
+1557,35,Supplements,Bavaria,44.83
+1558,35,Accessories,Hesse,54.34
+1559,35,Supplements,Bavaria,67.13
+1560,35,Sportswear,Hesse,175.90
+1561,35,Equipment,Bavaria,164.76
+1562,35,Supplements,Bavaria,119.79
+1563,35,Supplements,Bavaria,107.65
+1564,35,Equipment,North Rhine-Westphalia,88.22
+1565,35,Accessories,Bavaria,45.64
+1566,35,Accessories,Bavaria,16.52
+1567,34,Supplements,Berlin,69.25
+1568,34,Supplements,Berlin,137.11
+1569,34,Accessories,Hesse,11.37
+1570,34,Supplements,Bavaria,53.99
+1571,33,Supplements,North Rhine-Westphalia,71.82
+1572,33,Accessories,Bavaria,31.17
+1573,33,Accessories,North Rhine-Westphalia,18.75
+1574,33,Supplements,North Rhine-Westphalia,119.23
+1575,32,Equipment,Bavaria,78.14
+1576,32,Sportswear,North Rhine-Westphalia,159.62
+1577,32,Sportswear,Bavaria,141.15
+1578,32,Supplements,Berlin,124.77
+1579,32,Supplements,Berlin,119.71
+1580,31,Equipment,Hesse,240.03
+1581,31,Supplements,Hesse,88.17
+1582,31,Supplements,Hesse,16.86
+1583,31,Sportswear,North Rhine-Westphalia,68.45
+1584,31,Sportswear,Bavaria,59.35
+1585,31,Sportswear,North Rhine-Westphalia,65.88
+1586,31,Equipment,North Rhine-Westphalia,64.42
+1587,31,Sportswear,Bavaria,82.42
+1588,31,Accessories,Berlin,26.02
+1589,30,Sportswear,North Rhine-Westphalia,153.94
+1590,30,Equipment,Bavaria,90.80
+1591,30,Sportswear,Hesse,143.03
+1592,30,Supplements,Bavaria,15.20
+1593,30,Equipment,North Rhine-Westphalia,51.55
+1594,30,Equipment,North Rhine-Westphalia,272.92
+1595,30,Equipment,Berlin,307.19
+1596,30,Sportswear,North Rhine-Westphalia,145.02
+1597,30,Sportswear,Bavaria,93.75
+1598,30,Sportswear,Bavaria,52.25
+1599,30,Supplements,Bavaria,82.83
+1600,29,Equipment,Hesse,343.14
+1601,29,Equipment,Bavaria,268.19
+1602,29,Equipment,Berlin,250.18
+1603,29,Supplements,North Rhine-Westphalia,104.46
+1604,29,Accessories,Hesse,35.74
+1605,29,Sportswear,Hesse,41.61
+1606,29,Sportswear,Bavaria,160.79
+1607,29,Sportswear,North Rhine-Westphalia,103.55
+1608,29,Accessories,Bavaria,69.61
+1609,29,Equipment,North Rhine-Westphalia,167.83
+1610,28,Sportswear,North Rhine-Westphalia,51.64
+1611,28,Equipment,Bavaria,315.75
+1612,28,Supplements,North Rhine-Westphalia,27.07
+1613,28,Accessories,Bavaria,70.47
+1614,28,Sportswear,North Rhine-Westphalia,163.56
+1615,28,Sportswear,Hesse,30.47
+1616,28,Supplements,Bavaria,63.31
+1617,28,Equipment,Hesse,33.15
+1618,28,Equipment,North Rhine-Westphalia,228.87
+1619,28,Supplements,Bavaria,57.78
+1620,28,Sportswear,Bavaria,42.15
+1621,27,Supplements,North Rhine-Westphalia,27.15
+1622,27,Accessories,Bavaria,33.00
+1623,27,Equipment,North Rhine-Westphalia,131.48
+1624,27,Supplements,Hesse,76.51
+1625,27,Equipment,Hesse,125.45
+1626,27,Accessories,North Rhine-Westphalia,64.96
+1627,27,Sportswear,Bavaria,37.28
+1628,27,Supplements,Bavaria,104.62
+1629,27,Supplements,Bavaria,30.25
+1630,26,Sportswear,North Rhine-Westphalia,80.36
+1631,26,Sportswear,Hesse,122.32
+1632,26,Sportswear,Hesse,125.53
+1633,26,Sportswear,North Rhine-Westphalia,171.34
+1634,26,Sportswear,Bavaria,104.09
+1635,26,Supplements,North Rhine-Westphalia,130.42
+1636,26,Equipment,North Rhine-Westphalia,40.31
+1637,26,Sportswear,North Rhine-Westphalia,95.66
+1638,26,Sportswear,Bavaria,179.40
+1639,26,Supplements,Bavaria,122.09
+1640,25,Supplements,Berlin,42.03
+1641,25,Supplements,North Rhine-Westphalia,114.50
+1642,25,Sportswear,Berlin,170.77
+1643,25,Accessories,Bavaria,40.56
+1644,25,Supplements,Bavaria,40.73
+1645,25,Accessories,Bavaria,9.38
+1646,25,Supplements,Bavaria,31.59
+1647,25,Supplements,Hesse,69.24
+1648,25,Sportswear,Bavaria,58.67
+1649,25,Supplements,Berlin,46.12
+1650,25,Sportswear,Berlin,92.05
+1651,25,Sportswear,Hesse,139.22
+1652,25,Sportswear,Bavaria,115.78
+1653,25,Equipment,Hesse,193.84
+1654,25,Supplements,North Rhine-Westphalia,123.23
+1655,25,Supplements,Bavaria,61.12
+1656,25,Equipment,North Rhine-Westphalia,214.90
+1657,25,Supplements,Berlin,53.91
+1658,24,Equipment,Berlin,82.85
+1659,24,Sportswear,Bavaria,33.13
+1660,24,Equipment,Berlin,277.49
+1661,24,Supplements,Bavaria,108.67
+1662,24,Accessories,Bavaria,50.02
+1663,24,Supplements,Hesse,95.43
+1664,24,Supplements,Hesse,40.16
+1665,24,Supplements,North Rhine-Westphalia,23.93
+1666,24,Sportswear,North Rhine-Westphalia,84.11
+1667,24,Accessories,Hesse,5.31
+1668,24,Supplements,Bavaria,85.05
+1669,23,Sportswear,North Rhine-Westphalia,39.35
+1670,23,Supplements,North Rhine-Westphalia,63.25
+1671,23,Sportswear,North Rhine-Westphalia,159.98
+1672,23,Sportswear,North Rhine-Westphalia,133.46
+1673,23,Supplements,Bavaria,117.41
+1674,23,Sportswear,Bavaria,123.33
+1675,23,Supplements,Bavaria,93.69
+1676,23,Sportswear,Berlin,57.71
+1677,23,Supplements,North Rhine-Westphalia,30.89
+1678,23,Equipment,North Rhine-Westphalia,36.86
+1679,23,Supplements,North Rhine-Westphalia,48.90
+1680,23,Equipment,North Rhine-Westphalia,131.95
+1681,23,Equipment,North Rhine-Westphalia,211.24
+1682,22,Supplements,North Rhine-Westphalia,28.42
+1683,22,Supplements,Bavaria,92.58
+1684,22,Accessories,Hesse,74.12
+1685,22,Supplements,North Rhine-Westphalia,33.92
+1686,22,Supplements,Berlin,65.52
+1687,22,Sportswear,Bavaria,153.59
+1688,22,Supplements,North Rhine-Westphalia,80.12
+1689,22,Accessories,Berlin,43.57
+1690,21,Sportswear,Bavaria,105.13
+1691,21,Sportswear,North Rhine-Westphalia,171.61
+1692,21,Sportswear,Hesse,133.30
+1693,21,Sportswear,North Rhine-Westphalia,68.41
+1694,21,Sportswear,Hesse,39.93
+1695,21,Supplements,Berlin,120.16
+1696,21,Equipment,Berlin,273.96
+1697,21,Sportswear,Hesse,55.29
+1698,21,Equipment,North Rhine-Westphalia,263.15
+1699,21,Equipment,North Rhine-Westphalia,269.98
+1700,21,Supplements,North Rhine-Westphalia,75.52
+1701,21,Sportswear,Berlin,55.56
+1702,21,Supplements,Berlin,88.03
+1703,21,Supplements,Bavaria,22.31
+1704,21,Supplements,Bavaria,58.13
+1705,20,Supplements,North Rhine-Westphalia,87.04
+1706,20,Supplements,Hesse,91.19
+1707,20,Equipment,Bavaria,192.62
+1708,20,Sportswear,Berlin,62.06
+1709,20,Sportswear,North Rhine-Westphalia,162.14
+1710,20,Supplements,Bavaria,59.00
+1711,20,Supplements,Bavaria,107.44
+1712,20,Supplements,Bavaria,25.09
+1713,20,Sportswear,Bavaria,49.76
+1714,20,Equipment,Bavaria,83.37
+1715,20,Sportswear,Hesse,39.04
+1716,20,Accessories,Hesse,59.73
+1717,20,Sportswear,Berlin,81.32
+1718,20,Sportswear,Bavaria,157.41
+1719,20,Supplements,North Rhine-Westphalia,103.71
+1720,20,Supplements,Bavaria,82.82
+1721,20,Sportswear,North Rhine-Westphalia,148.93
+1722,19,Supplements,Berlin,111.62
+1723,19,Supplements,Bavaria,52.27
+1724,19,Supplements,Bavaria,105.70
+1725,19,Supplements,Hesse,24.99
+1726,19,Equipment,Hesse,273.69
+1727,19,Accessories,North Rhine-Westphalia,72.04
+1728,19,Sportswear,Bavaria,110.61
+1729,19,Sportswear,Berlin,93.58
+1730,19,Equipment,Bavaria,331.18
+1731,19,Sportswear,Berlin,118.83
+1732,19,Equipment,North Rhine-Westphalia,174.43
+1733,18,Sportswear,Hesse,103.03
+1734,18,Supplements,North Rhine-Westphalia,63.96
+1735,18,Supplements,North Rhine-Westphalia,27.93
+1736,18,Equipment,North Rhine-Westphalia,278.73
+1737,18,Supplements,Bavaria,132.03
+1738,18,Supplements,Bavaria,20.68
+1739,18,Sportswear,Bavaria,107.26
+1740,18,Supplements,North Rhine-Westphalia,108.58
+1741,18,Sportswear,North Rhine-Westphalia,172.53
+1742,18,Equipment,Bavaria,116.63
+1743,17,Equipment,Hesse,98.82
+1744,17,Sportswear,North Rhine-Westphalia,149.05
+1745,17,Supplements,Hesse,88.57
+1746,17,Supplements,North Rhine-Westphalia,43.32
+1747,17,Equipment,Hesse,129.55
+1748,17,Equipment,Hesse,158.86
+1749,17,Supplements,North Rhine-Westphalia,147.45
+1750,17,Equipment,Berlin,146.30
+1751,17,Supplements,North Rhine-Westphalia,35.67
+1752,17,Equipment,North Rhine-Westphalia,47.96
+1753,16,Sportswear,North Rhine-Westphalia,94.36
+1754,16,Accessories,Berlin,11.41
+1755,16,Supplements,Hesse,126.92
+1756,16,Equipment,Hesse,305.33
+1757,16,Equipment,Hesse,152.32
+1758,16,Supplements,Bavaria,149.76
+1759,15,Accessories,Hesse,56.38
+1760,15,Sportswear,North Rhine-Westphalia,49.22
+1761,15,Supplements,North Rhine-Westphalia,112.49
+1762,15,Equipment,North Rhine-Westphalia,189.00
+1763,15,Sportswear,Bavaria,77.38
+1764,15,Accessories,Bavaria,79.61
+1765,15,Equipment,North Rhine-Westphalia,63.91
+1766,15,Supplements,Berlin,29.25
+1767,15,Equipment,North Rhine-Westphalia,274.34
+1768,14,Sportswear,Hesse,116.15
+1769,14,Supplements,Hesse,80.10
+1770,14,Equipment,Bavaria,233.73
+1771,14,Sportswear,Bavaria,165.34
+1772,14,Supplements,Hesse,60.25
+1773,14,Supplements,Hesse,100.14
+1774,14,Supplements,North Rhine-Westphalia,90.06
+1775,14,Supplements,Hesse,17.02
+1776,14,Supplements,North Rhine-Westphalia,143.86
+1777,13,Supplements,Hesse,129.75
+1778,13,Supplements,Bavaria,117.08
+1779,13,Sportswear,Hesse,121.26
+1780,13,Supplements,North Rhine-Westphalia,100.61
+1781,12,Equipment,Bavaria,294.98
+1782,12,Supplements,Hesse,33.43
+1783,12,Supplements,Bavaria,82.90
+1784,12,Accessories,Bavaria,17.25
+1785,12,Accessories,Hesse,17.14
+1786,12,Equipment,North Rhine-Westphalia,85.66
+1787,12,Supplements,North Rhine-Westphalia,32.30
+1788,12,Accessories,Hesse,51.09
+1789,12,Equipment,Hesse,86.18
+1790,11,Accessories,Hesse,69.36
+1791,11,Accessories,North Rhine-Westphalia,28.43
+1792,11,Accessories,Hesse,76.06
+1793,11,Supplements,Bavaria,102.75
+1794,11,Accessories,Bavaria,77.10
+1795,11,Supplements,North Rhine-Westphalia,71.33
+1796,11,Equipment,Hesse,289.28
+1797,11,Equipment,Bavaria,193.10
+1798,11,Equipment,North Rhine-Westphalia,271.03
+1799,11,Equipment,North Rhine-Westphalia,338.23
+1800,11,Sportswear,Hesse,118.72
+1801,11,Sportswear,North Rhine-Westphalia,124.77
+1802,11,Supplements,North Rhine-Westphalia,92.50
+1803,10,Sportswear,Bavaria,31.13
+1804,10,Sportswear,Hesse,53.21
+1805,10,Sportswear,Berlin,70.12
+1806,10,Accessories,Bavaria,38.01
+1807,10,Supplements,North Rhine-Westphalia,38.56
+1808,10,Sportswear,Berlin,126.29
+1809,10,Supplements,Berlin,114.72
+1810,10,Accessories,North Rhine-Westphalia,60.77
+1811,10,Supplements,North Rhine-Westphalia,128.64
+1812,10,Accessories,North Rhine-Westphalia,37.90
+1813,10,Supplements,Berlin,21.35
+1814,10,Supplements,Berlin,79.84
+1815,9,Equipment,North Rhine-Westphalia,237.24
+1816,9,Equipment,North Rhine-Westphalia,175.69
+1817,9,Equipment,Berlin,52.30
+1818,9,Sportswear,Hesse,147.18
+1819,9,Equipment,North Rhine-Westphalia,331.43
+1820,9,Supplements,Bavaria,59.00
+1821,9,Supplements,Berlin,76.02
+1822,9,Sportswear,Hesse,28.31
+1823,9,Supplements,North Rhine-Westphalia,70.35
+1824,9,Sportswear,Berlin,158.92
+1825,9,Supplements,Berlin,145.03
+1826,8,Supplements,Hesse,64.65
+1827,8,Equipment,Hesse,223.78
+1828,8,Supplements,Hesse,60.93
+1829,8,Sportswear,Bavaria,163.09
+1830,8,Sportswear,Berlin,105.54
+1831,8,Sportswear,Hesse,165.61
+1832,8,Supplements,North Rhine-Westphalia,129.06
+1833,8,Equipment,Hesse,84.36
+1834,8,Supplements,Bavaria,52.34
+1835,8,Supplements,North Rhine-Westphalia,37.01
+1836,7,Equipment,Bavaria,216.92
+1837,7,Sportswear,Hesse,146.85
+1838,7,Supplements,North Rhine-Westphalia,87.59
+1839,7,Accessories,Bavaria,68.40
+1840,7,Sportswear,Bavaria,160.30
+1841,7,Supplements,Hesse,67.57
+1842,7,Accessories,Bavaria,27.07
+1843,7,Supplements,North Rhine-Westphalia,134.40
+1844,7,Equipment,Bavaria,293.13
+1845,7,Supplements,Bavaria,114.11
+1846,7,Sportswear,Hesse,130.76
+1847,7,Supplements,Bavaria,29.62
+1848,7,Accessories,Berlin,20.39
+1849,7,Supplements,Bavaria,87.37
+1850,6,Equipment,Bavaria,158.53
+1851,6,Supplements,North Rhine-Westphalia,149.99
+1852,6,Supplements,Berlin,81.71
+1853,6,Accessories,Hesse,65.69
+1854,6,Supplements,Hesse,94.37
+1855,6,Supplements,Bavaria,139.43
+1856,5,Supplements,North Rhine-Westphalia,99.62
+1857,5,Equipment,Berlin,265.04
+1858,5,Supplements,Hesse,149.51
+1859,5,Equipment,Bavaria,56.83
+1860,5,Equipment,Bavaria,124.18
+1861,5,Supplements,North Rhine-Westphalia,25.75
+1862,5,Sportswear,Hesse,75.97
+1863,5,Supplements,Bavaria,131.25
+1864,4,Supplements,North Rhine-Westphalia,98.03
+1865,4,Equipment,Hesse,284.36
+1866,4,Supplements,Bavaria,37.22
+1867,3,Equipment,North Rhine-Westphalia,38.97
+1868,3,Equipment,Bavaria,133.86
+1869,3,Accessories,North Rhine-Westphalia,20.79
+1870,3,Sportswear,Bavaria,168.38
+1871,3,Supplements,Berlin,47.88
+1872,3,Supplements,North Rhine-Westphalia,24.44
+1873,3,Supplements,Bavaria,55.87
+1874,3,Equipment,Bavaria,41.67
+1875,3,Supplements,Hesse,89.78
+1876,3,Supplements,North Rhine-Westphalia,23.28
+1877,3,Accessories,Bavaria,34.52
+1878,3,Supplements,Hesse,130.44
+1879,3,Equipment,North Rhine-Westphalia,150.48
+1880,2,Equipment,Bavaria,199.55
+1881,2,Supplements,North Rhine-Westphalia,75.35
+1882,2,Accessories,Berlin,72.46
+1883,2,Supplements,Bavaria,91.05
+1884,2,Sportswear,North Rhine-Westphalia,107.75
+1885,2,Supplements,Bavaria,80.03
+1886,1,Equipment,Bavaria,101.18
+1887,1,Sportswear,North Rhine-Westphalia,136.60
+1888,1,Equipment,Hesse,40.02
+1889,1,Sportswear,Berlin,64.63
+1890,1,Supplements,North Rhine-Westphalia,76.02
+1891,1,Sportswear,Bavaria,105.08
+1892,1,Equipment,Bavaria,312.35
+1893,1,Accessories,Berlin,19.54
+1894,1,Supplements,Bavaria,92.75
+1895,1,Supplements,Bavaria,111.15
+1896,1,Equipment,Bavaria,249.21
+1897,1,Sportswear,Bavaria,81.40
+1898,1,Supplements,Berlin,41.79
+1899,1,Accessories,Berlin,73.62
+1900,1,Supplements,North Rhine-Westphalia,57.37
